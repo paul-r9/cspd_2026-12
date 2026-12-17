@@ -9,14 +9,12 @@ import org.junit.jupiter.api.Test;
 class GildedRoseApprovalTests {
 
     @Test
-    @Disabled
     void test_UpdateQuality_SingleItem() {
         CombinationApprovals.verifyAllCombinations(
                 this::doUpdateQuality,
-//                new String[] {"foo", "Aged Brie", "Backstage passes to a TAFKAL80ETC concert", "Sulfuras, Hand of Ragnaros"},
-                new String[] {"regular item"},
-                new Integer[] { 0 },  // SellIn
-                new Integer[] { 10 }  // Quality
+                new String[] {"regular item", "Aged Brie", "Backstage passes to a TAFKAL80ETC concert", "Sulfuras, Hand of Ragnaros"},
+                new Integer[] { -1, 0, 1, 20 },  // SellIn
+                new Integer[] { -1, 0, 1, 10, 20, 49, 50, 51 }  // Quality
         );
     }
 
